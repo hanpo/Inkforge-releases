@@ -286,53 +286,39 @@ section {
 .screenshot-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1rem;
+  gap: 1.25rem;
 }
 
 .screenshot-frame {
-  aspect-ratio: 16 / 10;
-  background:
-    linear-gradient(135deg, var(--deep-indigo) 0%, var(--night-violet) 100%);
+  margin: 0;
+  background: var(--deep-indigo);
   border: 1px solid var(--dusk-plum);
   border-radius: var(--radius);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
   overflow: hidden;
+  transition: border-color 150ms, transform 150ms, box-shadow 150ms;
 }
 
-.screenshot-frame::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background:
-    repeating-linear-gradient(
-      0deg,
-      transparent 0,
-      transparent 3px,
-      rgba(0, 240, 255, 0.025) 3px,
-      rgba(0, 240, 255, 0.025) 4px
-    );
-  pointer-events: none;
+.screenshot-frame:hover {
+  border-color: var(--electric-cyan);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(0, 240, 255, 0.12);
 }
 
-.screenshot-label {
+.screenshot-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--void-black);
+}
+
+.screenshot-frame figcaption {
   font-family: var(--font-mono);
-  color: var(--phantom-gray);
-  font-size: 0.85rem;
-  letter-spacing: 0.08em;
-  position: relative;
-  z-index: 1;
-}
-
-.screenshot-note {
-  font-family: var(--font-mono);
-  color: var(--phantom-gray);
-  font-size: 0.85rem;
+  color: var(--drift-blue);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  padding: 0.75rem 1rem;
+  border-top: 1px solid var(--dusk-plum);
   text-align: center;
-  margin-top: 1.5rem;
-  letter-spacing: 0.06em;
 }
 
 /* ---------- Download ---------- */
