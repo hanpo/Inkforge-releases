@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIGNAL LOST · Inkforge</title>
+<meta name="theme-color" content="#05030E">
+<link rel="stylesheet" href="/Inkforge-releases/assets/style.css">
+<style>
+  .lost-wrap {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+  }
+  .lost-code {
+    font-family: var(--font-mono);
+    color: var(--hot-magenta);
+    font-size: 0.9rem;
+    letter-spacing: 0.18em;
+    margin: 0 0 1.5rem;
+    text-shadow: 0 0 8px rgba(255, 46, 151, 0.5);
+  }
+  .lost-title {
+    font-family: var(--font-mono);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin: 0 0 1rem;
+    line-height: 1.1;
+  }
+  .lost-msg {
+    color: var(--drift-blue);
+    margin: 0 0 2rem;
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/Inkforge-releases/" aria-label="Inkforge">
+    <span class="brand-mark">▮</span>
+    <span class="brand-text">inkforge</span>
+  </a>
+  <nav class="lang-switch" aria-label="Language">
+    <button data-set-lang="zh" aria-pressed="true">中文</button>
+    <button data-set-lang="en" aria-pressed="false">EN</button>
+    <button data-set-lang="ja" aria-pressed="false">日本語</button>
+  </nav>
+</header>
+<main class="lost-wrap">
+  <p class="lost-code">// SIGNAL LOST · 404</p>
+  <h1 class="lost-title">
+    <span class="t-zh">這個頁面消失在格網之外。</span>
+    <span class="t-en">This page vanished into the grid.</span>
+    <span class="t-ja">このページはグリッドの外へ消えました。</span>
+  </h1>
+  <p class="lost-msg">
+    <span class="t-zh">連結可能已過期,或這個座標從未存在。回到主頁繼續寫吧。</span>
+    <span class="t-en">The link may have expired, or this coordinate never existed. Head back home and keep writing.</span>
+    <span class="t-ja">リンクが期限切れか、座標が存在しません。ホームに戻って執筆を続けましょう。</span>
+  </p>
+  <a class="btn btn-primary" href="/Inkforge-releases/">
+    <span class="t-zh">回到主頁</span>
+    <span class="t-en">Back to home</span>
+    <span class="t-ja">ホームに戻る</span>
+  </a>
+</main>
+<script src="/Inkforge-releases/assets/lang.js" defer></script>
+</body>
+</html>
